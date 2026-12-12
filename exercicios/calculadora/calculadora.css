@@ -1,6 +1,0 @@
-.calculadora { width: min(100%, 420px); }
-#expressao { min-height: 1.6em; text-align: right; margin: 0; }
-#visor { display: block; padding: 5px 0 16px; text-align: right; font-size: clamp(1.5rem, 6vw, 2.4rem); overflow-wrap: anywhere; }
-.teclas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-.teclas button { min-height: 46px; padding-inline: 2px; }
-.teclas [data-tecla="0"] { grid-column: span 3; }
