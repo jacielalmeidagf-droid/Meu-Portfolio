@@ -1,0 +1,29 @@
+.tabuleiros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: 12px;
+    max-width: 880px;
+}
+figure { margin: 0; }
+figcaption { color: var(--secundario); text-align: center; margin-top: 4px; }
+.tabuleiro {
+    display: flex;
+    padding: 7px;
+    aspect-ratio: 1;
+    background: #123044;
+    border: 1px solid #23445d;
+    border-radius: 6px;
+}
+.tabuleiro i { display: block; width: 19%; aspect-ratio: 1; border-radius: 4px; background: #92cfff; }
+.tabuleiro i:nth-child(2) { background: #59aae9; }
+.tabuleiro i:nth-child(3) { background: #3586cb; }
+.tabuleiro i:nth-child(4) { background: #245e99; }
+.caso-1 { justify-content: space-around; }
+.caso-2 { flex-direction: column-reverse; }
+.caso-3 { flex-direction: column; align-items: center; justify-content: space-between; }
+.caso-4 { justify-content: center; align-items: center; }
+.caso-5 { justify-content: flex-end; align-items: flex-end; }
+.caso-6 i:nth-child(2) { flex-grow: 1; height: 19%; }
+.caso-7 i:nth-child(3) { background: #fff; }
+.caso-8 { flex-wrap: wrap; align-content: flex-start; row-gap: 10%; }
+.caso-8 i { width: 37%; }
